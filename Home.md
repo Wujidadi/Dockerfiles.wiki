@@ -1,3 +1,1 @@
-## Dockerfiles of Wujidadi (Taras)
-
-Wiki home.
+Dockerfiles of Wujidadi (Taras) Wiki home.
